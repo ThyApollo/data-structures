@@ -1,0 +1,21 @@
+# Visual Studio build artifacts
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.obj
+*.ipch
+*.pch
+*.pdb
+*.ilk
+*.exe
+*.user
+*.suo
+*.tlog
+*.lastbuildstate
+*.db
+*.opendb
+ipch/
